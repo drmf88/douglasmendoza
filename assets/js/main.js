@@ -133,8 +133,8 @@
     
       // Helper: detecta si el panel es IT o GEO para elegir "Ver 27 más" vs "Ver 11 más"
       const getMoreKeyByPanel = (panelEl) => {
-        if (!panelEl) return 'cert_more_27';
-        return panelEl.id === 'certs-geo' ? 'cert_more_11' : 'cert_more_27';
+        if (!panelEl) return 'cert_more_29';
+        return panelEl.id === 'certs-geo' ? 'cert_more_11' : 'cert_more_29';
       };
     
       // Helper: setea el texto correcto del botón según estado colapsado/expandido
@@ -394,9 +394,9 @@
           ]),
         
           // HERO
-          hero_h1: "Infraestructura estable, procesos claros y menos incidentes en operaciones críticas.",
+          hero_h1: "Ingeniería de Pozos y Tecnología Aplicada a Operaciones Oil & Gas.",
           hero_lead:
-            "Soy Ingeniero Geólogo con experiencia en Oil & Gas, especializado en la integración de tecnología y operaciones. He trabajado en entornos de producción administrando e implementando soluciones de IT, automatización y soporte de infraestructuras críticas, contribuyendo a la eficiencia y continuidad de procesos de perforación, desarrollo y operación.",
+            "Ingeniero Geólogo con sólida trayectoria en perforación, workover y operaciones en tiempo real (RTO). Especializado en el diseño de programas de pozo, intervenciones, punzados y geonavegación, con foco en el monitoreo de parámetros, estándares operativos y gestión de desvíos. Combino el criterio de campo con experiencia en soporte de aplicaciones upstream e integración de datos, optimizando la toma de decisiones, la eficiencia y la continuidad operativa.",
           hero_cta_contacto: "Contactarme",
           hero_cta_cv: "Descargar CV (PDF)",
         
@@ -404,12 +404,12 @@
           hero_profile_aria: "Perfil",
           hero_avatar_alt: "Foto de Douglas Mendoza",
           hero_profile_meta: "Neuquén, Argentina · Inglés B1",
-          hero_mini_actual_label: "Actual:",
-          hero_mini_actual_value: "Soporte de Aplicaciones Upstream",
-          hero_mini_db_label: "DB:",
-          hero_mini_db_value: "Oracle + MS SQL Server",
-          hero_mini_auto_label: "Automatización:",
-          hero_mini_auto_value: "Python + PowerShell",
+          hero_mini_actual_label: "Experiencia:",
+          hero_mini_actual_value: "Perforación · Workover · Geonavegación",
+          hero_mini_db_label: "Aplicaciones:",
+          hero_mini_db_value: "OpenWells · Corva · StarSteer · Petrel",
+          hero_mini_auto_label: "Tecnología:",
+          hero_mini_auto_value: "Soporte Upstream · Datos · Automatización",
           hero_btn_linkedin: "LinkedIn",
           hero_btn_email: "Email",
           hero_btn_whatsapp: "WhatsApp",
@@ -418,63 +418,55 @@
           // SERVICIOS (sección)
           sec_servicios: "Servicios",
           sec_servicios_desc:
-            "Experiencia real en operación, estabilidad y continuidad de sistemas críticos en entornos de Oil & Gas, producción y TI corporativa.",
+            "Experiencia que integra ingeniería de perforación y workover con soporte tecnológico para operaciones Oil & Gas, desde la planificación y el seguimiento en campo hasta la continuidad de aplicaciones críticas.",
         
-          srv1_title: "Soporte de Apps (Oil & Gas)",
-          srv1_desc:
-            "Soporte funcional y técnico de aplicaciones críticas para operaciones de pozos, asegurando continuidad, estabilidad y correcta adopción por los usuarios.",
-          srv1_li1: "OpenWells, Autosync, Data Analyzer, Profile",
-          srv1_li2: "RTIC: StarSteer, Corva, Pason",
-          srv1_li3: "Capacitación, gestión de incidentes y continuidad",
+          srv1_title: "Soporte de aplicaciones para Oil & Gas",
+          srv1_desc: "Soporte funcional y técnico de aplicaciones de perforación y producción para mantener la calidad de los datos y la continuidad operativa.",
+          srv1_li1: "OpenWells, Autosync, Data Analyzer y Profile",
+          srv1_li2: "Gestión de incidentes, usuarios y datos operativos",
+          srv1_li3: "Capacitación, troubleshooting y continuidad del servicio",
         
-          srv2_title: "Implementación & Deploy",
-          srv2_desc:
-            "Puesta en producción de aplicaciones y servicios, controlando configuración, estabilidad y resolución de incidencias post go-live.",
-          srv2_li1: "Tomcat, Nginx, IIS, Apache, cPanel",
-          srv2_li2: "Releases, validación, rollback y troubleshooting",
-          srv2_li3: "Ambientes Test/Prod, parametrización y soporte",
+          srv2_title: "Perforación y workover",
+          srv2_desc: "Planificación y soporte de ingeniería para perforación, workover e intervenciones de pozo, desde el programa hasta la ejecución en campo.",
+          srv2_li1: "Programas operativos, workover y operaciones de punzado",
+          srv2_li2: "Simulaciones de torque, drag, hidráulica y cementación",
+          srv2_li3: "Tiempos, costos AFE, KPIs, NPT y seguimiento de ejecución",
         
-          srv3_title: "Soporte IT & Admin (AD / M365)",
-          srv3_desc:
-            "Administración de dominio, correo y soporte IT a usuarios, garantizando operación diaria y continuidad del negocio.",
-          srv3_li1: "Active Directory, GPOs, permisos y accesos",
-          srv3_li2: "Microsoft 365 / Exchange: cuentas y troubleshooting",
-          srv3_li3: "Soporte a PyMEs y grandes empresas (remoto / onsite)",
+          srv3_title: "Operaciones en tiempo real (RTO)",
+          srv3_desc: "Seguimiento en tiempo real del desempeño de perforación para comparar la operación con el programa y facilitar decisiones oportunas.",
+          srv3_li1: "ROP, WOB, RPM, torque, caudal, presión y ECD",
+          srv3_li2: "Coeficientes de perforabilidad, tendencias y límites operativos",
+          srv3_li3: "Alertas de desvíos, optimización de parámetros y coordinación con campo",
         
-          srv4_title: "Infraestructura & SysAdmin",
-          srv4_desc:
-            "Gestión de infraestructura on-premises y cloud, enfocada en disponibilidad, seguridad básica y continuidad operativa.",
-          srv4_li1: "Windows Server / Linux (on-premises y cloud)",
-          srv4_li2: "Firewall, VPN, acceso remoto y networking",
-          srv4_li3: "Parches, hardening básico y backups",
+          srv4_title: "Geonavegación y geología operativa",
+          srv4_desc: "Integración de información geológica y operacional para orientar la trayectoria del pozo y apoyar decisiones durante la perforación.",
+          srv4_li1: "Seguimiento de trayectoria y correlación geológica",
+          srv4_li2: "Interpretación de datos de pozo con StarSteer y Petrel",
+          srv4_li3: "Correlación geológica, recomendaciones y cambios operativos",
         
-          srv5_title: "Databases & Performance",
-          srv5_desc:
-            "Administración y optimización de bases de datos, asegurando performance, integridad y acceso controlado a la información.",
-          srv5_li1: "Oracle, SQL Server, MySQL",
-          srv5_li2: "Roles, permisos, backups y accesos",
-          srv5_li3: "Optimización de queries, SPs y triggers",
+          srv5_title: "Implementación y despliegue de aplicaciones",
+          srv5_desc: "Puesta en producción de aplicaciones y servicios con control de configuración, validación y soporte posterior al lanzamiento.",
+          srv5_li1: "Tomcat, Nginx, IIS, Apache y cPanel",
+          srv5_li2: "Releases, validación, rollback y troubleshooting",
+          srv5_li3: "Ambientes de prueba/producción y parametrización",
         
-          srv6_title: "Observabilidad & Monitoreo",
-          srv6_desc:
-            "Monitoreo de aplicaciones e infraestructura para detección temprana de incidentes y análisis de causa raíz.",
-          srv6_li1: "Dashboards en Grafana",
-          srv6_li2: "Nagios XI, alertas y métricas",
-          srv6_li3: "Análisis de logs y RCA básico",
+          srv6_title: "Infraestructura, SysAdmin y soporte IT",
+          srv6_desc: "Administración y soporte de plataformas, usuarios y servicios para mantener disponibles los entornos de trabajo.",
+          srv6_li1: "Windows Server, Linux, Active Directory y GPOs",
+          srv6_li2: "Microsoft 365, Exchange, permisos y accesos",
+          srv6_li3: "Redes, VPN, parches, backups y soporte remoto/presencial",
         
-          srv7_title: "Automatización & Scripting",
-          srv7_desc:
-            "Desarrollo de automatizaciones y herramientas internas para mejorar eficiencia operativa y reducir errores manuales.",
-          srv7_li1: "Python (PySide6, pandas), PowerShell, Bash",
-          srv7_li2: "ETL liviano, reportes y scripts",
-          srv7_li3: "Herramientas internas a medida",
+          srv7_title: "Datos, bases de datos y performance",
+          srv7_desc: "Administración, análisis y optimización de datos para dar soporte a aplicaciones y decisiones operativas.",
+          srv7_li1: "Oracle, SQL Server y MySQL",
+          srv7_li2: "Roles, permisos, backups y accesos",
+          srv7_li3: "Consultas, procedimientos, ETL y reportes",
         
-          srv8_title: "Drilling & Geonavegación",
-          srv8_desc:
-            "Asesoramiento técnico en perforación y workover, enfocado en optimización de tiempos, costos y ejecución operativa en campo.",
-          srv8_li1: "Programas operativos de perforación y workover",
-          srv8_li2: "Diseño de trayectorias, geonavegación y simulaciones",
-          srv8_li3: "Tiempos, costos AFE, KPIs, NPT y performance",
+          srv8_title: "Monitoreo y automatización",
+          srv8_desc: "Observabilidad de aplicaciones e infraestructura, más automatizaciones que reducen tareas manuales y ayudan a detectar incidentes temprano.",
+          srv8_li1: "Grafana, Nagios XI, alertas, métricas y análisis de logs",
+          srv8_li2: "Python, PowerShell, Bash y herramientas internas",
+          srv8_li3: "Análisis de causa raíz, scripts y reportes operativos",
         
           // PROYECTOS
           sec_proyectos: "Proyectos",
@@ -587,10 +579,14 @@
           cert_tabs_aria: "Categorías de certificaciones",
           cert_tab_it: "Tecnología & IT",
           cert_tab_geo: "Perforación & Geociencia",
-          cert_more_27: "Ver 27 más",
+          cert_more_29: "Ver 29 más",
           cert_more_11: "Ver 11 mas",
           cert_less: "Ver menos",
 
+          cert_tec33_title: "Data Analytics con Python",
+          cert_tec33_alt: "Certificado de Data Analytics con Python",
+          cert_tec32_title: "Introducción a Inteligencia Artificial",
+          cert_tec32_alt: "Curso de Introducción a Inteligencia Artificial",
           cert_tec31_title: "Qt / PySide",
           cert_tec30_title: "Scrum / Agile",
           cert_tec29_title: "C# .NET",
@@ -706,21 +702,21 @@
             "Oil & Gas · Engineering · Drilling · Workover · Geosteering",
           ]),
         
-          hero_h1: "Stable infrastructure, clear processes, and fewer incidents in critical operations.",
+          hero_h1: "Well Engineering and Technology Applied to Oil & Gas Operations.",
           hero_lead:
-            "Geologist Engineer with Oil & Gas experience, focused on integrating technology and operations. I’ve worked in production environments managing and deploying IT solutions, automation, and support for critical infrastructures—improving efficiency and operational continuity across drilling, development, and operations.",
+            "Geologist Engineer with a strong background in drilling, workover, and real-time operations (RTO). Specialized in well program design, interventions, perforating, and geosteering, with a focus on parameter monitoring, operating standards, and deviation management. I combine sound field judgment with upstream application support and data integration experience to improve decision-making, efficiency, and operational continuity.",
           hero_cta_contacto: "Contact me",
           hero_cta_cv: "Download CV (PDF)",
         
           hero_profile_aria: "Profile",
           hero_avatar_alt: "Photo of Douglas Mendoza",
           hero_profile_meta: "Neuquén, Argentina · English B1",
-          hero_mini_actual_label: "Current:",
-          hero_mini_actual_value: "Upstream Applications Support",
-          hero_mini_db_label: "DB:",
-          hero_mini_db_value: "Oracle + MS SQL Server",
-          hero_mini_auto_label: "Automation:",
-          hero_mini_auto_value: "Python + PowerShell",
+          hero_mini_actual_label: "Experience:",
+          hero_mini_actual_value: "Drilling · Workover · Geosteering",
+          hero_mini_db_label: "Applications:",
+          hero_mini_db_value: "OpenWells · Corva · StarSteer · Petrel",
+          hero_mini_auto_label: "Technology:",
+          hero_mini_auto_value: "Upstream Support · Data · Automation",
           hero_btn_linkedin: "LinkedIn",
           hero_btn_email: "Email",
           hero_btn_whatsapp: "WhatsApp",
@@ -728,63 +724,55 @@
         
           sec_servicios: "Services",
           sec_servicios_desc:
-            "Hands-on experience operating, stabilizing, and supporting critical systems in Oil & Gas, production environments, and corporate IT.",
+            "Experience combining drilling and workover engineering with technology support for Oil & Gas operations, from planning and field performance tracking to continuity of critical applications.",
         
-          srv1_title: "Apps Support (Oil & Gas)",
-          srv1_desc:
-            "Functional and technical support for mission-critical well operations applications—ensuring continuity, stability, and user adoption.",
-          srv1_li1: "OpenWells, Autosync, Data Analyzer, Profile",
-          srv1_li2: "RTIC: StarSteer, Corva, Pason",
-          srv1_li3: "Training, incident management, and continuity",
+          srv1_title: "Oil & Gas application support",
+          srv1_desc: "Functional and technical support for drilling and production applications to maintain data quality and operational continuity.",
+          srv1_li1: "OpenWells, Autosync, Data Analyzer, and Profile",
+          srv1_li2: "Incident, user, and operational data management",
+          srv1_li3: "Training, troubleshooting, and service continuity",
         
-          srv2_title: "Implementation & Deployment",
-          srv2_desc:
-            "Go-live and deployment of apps/services with configuration control, stability, and post-launch troubleshooting.",
-          srv2_li1: "Tomcat, Nginx, IIS, Apache, cPanel",
-          srv2_li2: "Releases, validation, rollback, and troubleshooting",
-          srv2_li3: "Test/Prod environments, configuration, and support",
+          srv2_title: "Drilling and workover",
+          srv2_desc: "Engineering planning and support for drilling, workover, and well interventions, from program preparation through field execution.",
+          srv2_li1: "Operating programs, workover, and perforating operations",
+          srv2_li2: "Torque, drag, hydraulics, and cementing simulations",
+          srv2_li3: "Time, AFE costs, KPIs, NPT, and execution tracking",
         
-          srv3_title: "IT Support & Admin (AD / M365)",
-          srv3_desc:
-            "Domain and email administration plus user support—ensuring day-to-day operations and business continuity.",
-          srv3_li1: "Active Directory, GPOs, permissions, and access control",
-          srv3_li2: "Microsoft 365 / Exchange: accounts and troubleshooting",
-          srv3_li3: "Support for SMBs and large enterprises (remote / onsite)",
+          srv3_title: "Real-time operations (RTO)",
+          srv3_desc: "Real-time drilling performance tracking to compare operations with the well program and support timely decisions.",
+          srv3_li1: "ROP, WOB, RPM, torque, flow rate, pressure, and ECD",
+          srv3_li2: "Drillability coefficients, trends, and operating limits",
+          srv3_li3: "Deviation alerts, parameter optimization, and field coordination",
         
-          srv4_title: "Infrastructure & SysAdmin",
-          srv4_desc:
-            "On-prem and cloud infrastructure management focused on availability, baseline security, and operational continuity.",
-          srv4_li1: "Windows Server / Linux (on-prem and cloud)",
-          srv4_li2: "Firewall, VPN, remote access, and networking",
-          srv4_li3: "Patching, baseline hardening, and backups",
+          srv4_title: "Geosteering and operational geology",
+          srv4_desc: "Integration of geological and operational information to guide well trajectory and support decisions while drilling.",
+          srv4_li1: "Trajectory tracking and geological correlation",
+          srv4_li2: "Well data interpretation using StarSteer and Petrel",
+          srv4_li3: "Geological correlation, recommendations, and operational changes",
         
-          srv5_title: "Databases & Performance",
-          srv5_desc:
-            "Database administration and optimization to ensure performance, integrity, and controlled access to information.",
-          srv5_li1: "Oracle, SQL Server, MySQL",
-          srv5_li2: "Roles, permissions, backups, and access",
-          srv5_li3: "Query optimization, stored procedures, and triggers",
+          srv5_title: "Application deployment",
+          srv5_desc: "Application and service go-lives with configuration control, validation, and post-launch support.",
+          srv5_li1: "Tomcat, Nginx, IIS, Apache, and cPanel",
+          srv5_li2: "Releases, validation, rollback, and troubleshooting",
+          srv5_li3: "Test/production environments and configuration",
         
-          srv6_title: "Observability & Monitoring",
-          srv6_desc:
-            "Application and infrastructure monitoring for early detection of incidents and basic root cause analysis.",
-          srv6_li1: "Grafana dashboards",
-          srv6_li2: "Nagios XI, alerts, and metrics",
-          srv6_li3: "Log analysis and basic RCA",
+          srv6_title: "Infrastructure, systems, and IT support",
+          srv6_desc: "Administration and support of platforms, users, and services to keep work environments available.",
+          srv6_li1: "Windows Server, Linux, Active Directory, and GPOs",
+          srv6_li2: "Microsoft 365, Exchange, permissions, and access",
+          srv6_li3: "Networking, VPN, patching, backups, remote/on-site support",
         
-          srv7_title: "Automation & Scripting",
-          srv7_desc:
-            "Internal automations and tools to improve operational efficiency and reduce manual errors.",
-          srv7_li1: "Python (PySide6, pandas), PowerShell, Bash",
-          srv7_li2: "Lightweight ETL, reports, and scripts",
-          srv7_li3: "Custom internal tools",
+          srv7_title: "Databases, data, and performance",
+          srv7_desc: "Database administration, analysis, and optimization supporting applications and operational decisions.",
+          srv7_li1: "Oracle, SQL Server, and MySQL",
+          srv7_li2: "Roles, permissions, backups, and access",
+          srv7_li3: "Queries, stored procedures, ETL, and reports",
         
-          srv8_title: "Drilling & Geosteering",
-          srv8_desc:
-            "Technical advisory in drilling and workover focused on optimizing time, cost, and field execution.",
-          srv8_li1: "Operational programs for drilling and workover",
-          srv8_li2: "Trajectory design, geosteering, and simulations",
-          srv8_li3: "Time, cost (AFE), KPIs, NPT, and performance",
+          srv8_title: "Monitoring and automation",
+          srv8_desc: "Application and infrastructure observability, plus automation to reduce manual work and detect incidents early.",
+          srv8_li1: "Grafana, Nagios XI, alerts, metrics, and log analysis",
+          srv8_li2: "Python, PowerShell, Bash, and internal tools",
+          srv8_li3: "Root cause analysis, scripts, and operational reports",
         
           sec_proyectos: "Projects",
           sec_proyectos_desc:
@@ -893,10 +881,14 @@
           cert_tabs_aria: "Certification categories",
           cert_tab_it: "Technology & IT",
           cert_tab_geo: "Drilling & Geoscience",
-          cert_more_27: "View 27 more",
+          cert_more_29: "View 29 more",
           cert_more_11: "View 11 more",
           cert_less: "Ver menos",
 
+          cert_tec33_title: "Data Analytics with Python",
+          cert_tec33_alt: "Data Analytics with Python certificate",
+          cert_tec32_title: "Introduction to Artificial Intelligence",
+          cert_tec32_alt: "Introduction to Artificial Intelligence course",
           cert_tec31_title: "Qt / PySide",
           cert_tec30_title: "Scrum / Agile",
           cert_tec29_title: "C# .NET",
@@ -1009,21 +1001,21 @@
             "Oil & Gas · Engenharia · Perfuração · Workover · Geonavegação",
           ]),
         
-          hero_h1: "Infraestrutura estável, processos claros e menos incidentes em operações críticas.",
+          hero_h1: "Engenharia de Poços e Tecnologia Aplicada a Operações de Oil & Gas.",
           hero_lead:
-            "Engenheiro Geólogo com experiência em Oil & Gas, focado na integração entre tecnologia e operações. Atuei em ambientes de produção gerenciando e implantando soluções de TI, automação e suporte a infraestruturas críticas, contribuindo para eficiência e continuidade operacional em perfuração, desenvolvimento e operações.",
+            "Engenheiro Geólogo com sólida trajetória em perfuração, workover e operações em tempo real (RTO). Especializado no planejamento de programas de poço, intervenções, canhoneio e geonavegação, com foco no monitoramento de parâmetros, padrões operacionais e gestão de desvios. Combino conhecimento de campo com experiência em suporte a aplicações upstream e integração de dados para otimizar decisões, eficiência e continuidade operacional.",
           hero_cta_contacto: "Falar comigo",
           hero_cta_cv: "Baixar CV (PDF)",
         
           hero_profile_aria: "Perfil",
           hero_avatar_alt: "Foto de Douglas Mendoza",
           hero_profile_meta: "Neuquén, Argentina · Inglês B1",
-          hero_mini_actual_label: "Atual:",
-          hero_mini_actual_value: "Suporte a Aplicações Upstream",
-          hero_mini_db_label: "BD:",
-          hero_mini_db_value: "Oracle + MS SQL Server",
-          hero_mini_auto_label: "Automação:",
-          hero_mini_auto_value: "Python + PowerShell",
+          hero_mini_actual_label: "Experiência:",
+          hero_mini_actual_value: "Perfuração · Workover · Geonavegação",
+          hero_mini_db_label: "Aplicações:",
+          hero_mini_db_value: "OpenWells · Corva · StarSteer · Petrel",
+          hero_mini_auto_label: "Tecnologia:",
+          hero_mini_auto_value: "Suporte Upstream · Dados · Automação",
           hero_btn_linkedin: "LinkedIn",
           hero_btn_email: "Email",
           hero_btn_whatsapp: "WhatsApp",
@@ -1031,63 +1023,55 @@
         
           sec_servicios: "Serviços",
           sec_servicios_desc:
-            "Experiência prática em operação, estabilidade e suporte de sistemas críticos em Oil & Gas, ambientes de produção e TI corporativa.",
+            "Experiência que integra engenharia de perfuração e workover com suporte tecnológico para operações de Oil & Gas, do planejamento e acompanhamento em campo à continuidade de aplicações críticas.",
         
-          srv1_title: "Suporte de Apps (Oil & Gas)",
-          srv1_desc:
-            "Suporte funcional e técnico para aplicações críticas de operações de poços—garantindo continuidade, estabilidade e adoção pelos usuários.",
-          srv1_li1: "OpenWells, Autosync, Data Analyzer, Profile",
-          srv1_li2: "RTIC: StarSteer, Corva, Pason",
-          srv1_li3: "Treinamento, gestão de incidentes e continuidade",
+          srv1_title: "Suporte a aplicações de Oil & Gas",
+          srv1_desc: "Suporte funcional e técnico a aplicações de perfuração e produção para manter a qualidade dos dados e a continuidade operacional.",
+          srv1_li1: "OpenWells, Autosync, Data Analyzer e Profile",
+          srv1_li2: "Gestão de incidentes, usuários e dados operacionais",
+          srv1_li3: "Treinamento, troubleshooting e continuidade do serviço",
         
-          srv2_title: "Implementação & Deploy",
-          srv2_desc:
-            "Implantação (go-live) de aplicações e serviços com controle de configuração, estabilidade e troubleshooting pós-lançamento.",
-          srv2_li1: "Tomcat, Nginx, IIS, Apache, cPanel",
-          srv2_li2: "Releases, validação, rollback e troubleshooting",
-          srv2_li3: "Ambientes Test/Prod, parametrização e suporte",
+          srv2_title: "Perfuração e workover",
+          srv2_desc: "Planejamento e suporte de engenharia para perfuração, workover e intervenções em poços, do programa à execução em campo.",
+          srv2_li1: "Programas operacionais, workover e operações de canhoneio",
+          srv2_li2: "Simulações de torque, drag, hidráulica e cimentação",
+          srv2_li3: "Prazos, custos AFE, KPIs, NPT e acompanhamento da execução",
         
-          srv3_title: "Suporte IT & Admin (AD / M365)",
-          srv3_desc:
-            "Administração de domínio e e-mail, além de suporte a usuários—garantindo operação diária e continuidade do negócio.",
-          srv3_li1: "Active Directory, GPOs, permissões e acessos",
-          srv3_li2: "Microsoft 365 / Exchange: contas e troubleshooting",
-          srv3_li3: "Suporte a PMEs e grandes empresas (remoto / presencial)",
+          srv3_title: "Operações em tempo real (RTO)",
+          srv3_desc: "Acompanhamento em tempo real do desempenho da perfuração para comparar a operação com o programa do poço e apoiar decisões oportunas.",
+          srv3_li1: "ROP, WOB, RPM, torque, vazão, pressão e ECD",
+          srv3_li2: "Coeficientes de perfurabilidade, tendências e limites operacionais",
+          srv3_li3: "Alertas de desvios, otimização de parâmetros e coordenação com o campo",
         
-          srv4_title: "Infraestrutura & SysAdmin",
-          srv4_desc:
-            "Gestão de infraestrutura on-premises e cloud com foco em disponibilidade, segurança básica e continuidade operacional.",
-          srv4_li1: "Windows Server / Linux (on-premises e cloud)",
-          srv4_li2: "Firewall, VPN, acesso remoto e networking",
-          srv4_li3: "Patches, hardening básico e backups",
+          srv4_title: "Geonavegação e geologia operacional",
+          srv4_desc: "Integração de informações geológicas e operacionais para orientar a trajetória do poço e apoiar decisões durante a perfuração.",
+          srv4_li1: "Acompanhamento de trajetória e correlação geológica",
+          srv4_li2: "Interpretação de dados do poço com StarSteer e Petrel",
+          srv4_li3: "Correlação geológica, recomendações e mudanças operacionais",
         
-          srv5_title: "Databases & Performance",
-          srv5_desc:
-            "Administração e otimização de bancos de dados para garantir performance, integridade e acesso controlado.",
-          srv5_li1: "Oracle, SQL Server, MySQL",
-          srv5_li2: "Roles, permissões, backups e acessos",
-          srv5_li3: "Otimização de queries, SPs e triggers",
+          srv5_title: "Implementação e deploy de aplicações",
+          srv5_desc: "Entrada em produção de aplicações e serviços com controle de configuração, validação e suporte pós-implantação.",
+          srv5_li1: "Tomcat, Nginx, IIS, Apache e cPanel",
+          srv5_li2: "Releases, validação, rollback e troubleshooting",
+          srv5_li3: "Ambientes de teste/produção e parametrização",
         
-          srv6_title: "Observabilidade & Monitoramento",
-          srv6_desc:
-            "Monitoramento de aplicações e infraestrutura para detecção precoce de incidentes e análise básica de causa raiz.",
-          srv6_li1: "Dashboards no Grafana",
-          srv6_li2: "Nagios XI, alertas e métricas",
-          srv6_li3: "Análise de logs e RCA básico",
+          srv6_title: "Infraestrutura, sistemas e suporte de TI",
+          srv6_desc: "Administração e suporte de plataformas, usuários e serviços para manter os ambientes de trabalho disponíveis.",
+          srv6_li1: "Windows Server, Linux, Active Directory e GPOs",
+          srv6_li2: "Microsoft 365, Exchange, permissões e acessos",
+          srv6_li3: "Redes, VPN, patches, backups e suporte remoto/presencial",
         
-          srv7_title: "Automação & Scripting",
-          srv7_desc:
-            "Automações e ferramentas internas para melhorar eficiência operacional e reduzir erros manuais.",
-          srv7_li1: "Python (PySide6, pandas), PowerShell, Bash",
-          srv7_li2: "ETL leve, relatórios e scripts",
-          srv7_li3: "Ferramentas internas sob medida",
+          srv7_title: "Dados, bancos de dados e performance",
+          srv7_desc: "Administração, análise e otimização de bancos de dados para apoiar aplicações e decisões operacionais.",
+          srv7_li1: "Oracle, SQL Server e MySQL",
+          srv7_li2: "Roles, permissões, backups e acessos",
+          srv7_li3: "Consultas, procedimentos, ETL e relatórios",
         
-          srv8_title: "Drilling & Geonavegação",
-          srv8_desc:
-            "Assessoria técnica em perfuração e workover com foco em otimização de tempo, custo e execução em campo.",
-          srv8_li1: "Programas operacionais de perfuração e workover",
-          srv8_li2: "Desenho de trajetórias, geonavegação e simulações",
-          srv8_li3: "Tempo, custos (AFE), KPIs, NPT e performance",
+          srv8_title: "Monitoramento e automação",
+          srv8_desc: "Observabilidade de aplicações e infraestrutura, além de automações para reduzir tarefas manuais e detectar incidentes mais cedo.",
+          srv8_li1: "Grafana, Nagios XI, alertas, métricas e análise de logs",
+          srv8_li2: "Python, PowerShell, Bash e ferramentas internas",
+          srv8_li3: "Análise de causa raiz, scripts e relatórios operacionais",
         
           sec_proyectos: "Projetos",
           sec_proyectos_desc:
@@ -1196,10 +1180,14 @@
           cert_tabs_aria: "Categorias de certificações",
           cert_tab_it: "Tecnologia & IT",
           cert_tab_geo: "Perfuração & Geociência",
-          cert_more_27: "Ver mais 27",
+          cert_more_29: "Ver mais 29",
           cert_more_11: "Ver mais 11",
           cert_less: "Show less",
 
+          cert_tec33_title: "Data Analytics com Python",
+          cert_tec33_alt: "Certificado de Data Analytics com Python",
+          cert_tec32_title: "Introdução à Inteligência Artificial",
+          cert_tec32_alt: "Curso de Introdução à Inteligência Artificial",
           cert_tec31_title: "Qt / PySide",
           cert_tec30_title: "Scrum / Agile",
           cert_tec29_title: "C# .NET",
