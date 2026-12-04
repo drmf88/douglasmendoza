@@ -134,6 +134,8 @@ code{
 
 .section-head{ margin-bottom: 18px; }
 
+main p{ text-align: justify; }
+
 .section-head h2{
   margin:0 0 8px;
   font-size: clamp(22px, 2.2vw, 28px);
@@ -475,7 +477,6 @@ h2::after{
   font-size: 16px;
   margin: 0 0 20px;
   max-width: none;
-  text-align: left;
 }
 
 .hero-cta{
@@ -560,6 +561,12 @@ h2::after{
 /* ==========================================================
    11) Proyectos
    ========================================================== */
+.projects-grid{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .project .tag{
   display:inline-block;
   font-size: 12px;
@@ -843,14 +850,6 @@ h2::after{
 .service-card .list{ margin-top: 8px; }
 .service-card .list li{ margin: 4px 0; }
 
-/* En mobile, evitar justificado para mejor lectura */
-@media (max-width: 640px){
-  .service-card p,
-  .service-card .list li{
-    text-align: left;
-  }
-}
-
 /* ==========================================================
    17) Contacto
    ========================================================== */
@@ -1056,6 +1055,7 @@ h2::after{
 /* Tablets: servicios a 2 columnas */
 @media (max-width: 1024px){
   .grid-4{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .projects-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Ajustes generales intermedios */
@@ -1077,6 +1077,7 @@ h2::after{
 /* Mobile: servicios 1 columna + compactar container */
 @media (max-width: 640px){
   .grid-4{ grid-template-columns: 1fr; }
+  .projects-grid{ grid-template-columns: 1fr; }
 }
 
 /* Mobile pequeño */
@@ -1137,7 +1138,7 @@ h2::after{
 }
 
 /* Forzar recorte visual en miniatura */
-.project:nth-child(4) .thumb img{
+.project:nth-child(5) .thumb img{
   object-fit: cover;
   object-position: center;
   transform: scale(1.35);
