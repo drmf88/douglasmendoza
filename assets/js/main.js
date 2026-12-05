@@ -488,12 +488,11 @@
           proj6_li1: "Integración y correlación de registros de 122 pozos del yacimiento y 82 pozos vecinos.",
           proj6_li2: "Interpretación estratigráfica y estructural con apoyo de sísmica 3D y mapas geológicos.",
           proj6_li3: "Caracterización petrofísica y estimación de volúmenes y reservas de hidrocarburos.",
-          proj6_img1_alt: "Mapa estructural de la Arena O-12",
-          proj6_img2_alt: "Mapas de propiedades del modelo estático del yacimiento OFIM CNX 09",
+          proj6_img1_alt: "Mapas sedimentológicos, secciones estratigráficas y estructurales, y mapa estructural de la Arena O-12",
+          proj6_img2_alt: "Mapas de isopropiedades del yacimiento OFIM CNX 09",
           proj6_method_label: "Stack:",
           proj6_method: "Petrel · OFM · AutoCAD · MicroStation",
           proj6_result: "modelo integrado y estimación de reservas",
-          proj6_cta: "Pedir detalle",
         
           proj1_tag: "Analítica",
           proj1_title: "Analítica de Soporte Operativo",
@@ -542,12 +541,12 @@
           label_tip: "Tip:",
           label_stack: "Stack:",
           label_resultado: "Resultado:",
-          proj_cta_demo: "Pedir demo",
+          proj_cta_demo: "Pedir detalles",
         
           // EXPERIENCIA
           sec_experiencia: "Experiencia",
           sec_experiencia_desc:
-            "Mi trayectoria profesional abarca distintas áreas técnicas, desde operaciones en campo hasta tecnología y soporte de aplicaciones, permitiéndome integrar conocimiento operativo con soluciones digitales.",
+            "Mi trayectoria combina la ingeniería geológica y de perforación, la planificación y el seguimiento de operaciones en campo con la tecnología y el soporte de aplicaciones. Integro ambas áreas para responder a necesidades de Oil & Gas con soluciones técnicas y digitales.",
         
           xp_econat_logo_alt: "Logo ECONAT",
           xp_doctec_logo_alt: "Logo DOCTEC",
@@ -815,12 +814,11 @@
           proj6_li1: "Integrated and correlated well logs from 122 reservoir wells and 82 nearby wells.",
           proj6_li2: "Stratigraphic and structural interpretation supported by 3D seismic and geological maps.",
           proj6_li3: "Petrophysical characterization and estimation of hydrocarbon volumes and reserves.",
-          proj6_img1_alt: "Structural map of the O-12 Sand",
-          proj6_img2_alt: "Static model property maps for the OFIM CNX 09 reservoir",
+          proj6_img1_alt: "Sedimentological maps, stratigraphic and structural sections, and structural map of the O-12 Sand",
+          proj6_img2_alt: "Isoproperty maps of the OFIM CNX 09 reservoir",
           proj6_method_label: "Stack:",
           proj6_method: "Petrel · OFM · AutoCAD · MicroStation",
           proj6_result: "integrated model and reserve estimates",
-          proj6_cta: "Request details",
         
           proj1_tag: "Analytics",
           proj1_title: "Operational Support Analytics",
@@ -869,11 +867,11 @@
           label_tip: "Tip:",
           label_stack: "Stack:",
           label_resultado: "Outcome:",
-          proj_cta_demo: "Request a demo",
+          proj_cta_demo: "Request details",
         
           sec_experiencia: "Experience",
           sec_experiencia_desc:
-            "My professional path spans multiple technical areas, from field operations to technology and application support—allowing me to combine operational knowledge with digital solutions.",
+            "My career combines geological and drilling engineering, field planning and operational follow-up with technology and application support. I bring these areas together to address Oil & Gas needs with practical technical and digital solutions.",
         
           xp_econat_logo_alt: "ECONAT logo",
           xp_doctec_logo_alt: "DOCTEC logo",
@@ -1136,12 +1134,11 @@
           proj6_li1: "Integração e correlação de perfis de 122 poços do reservatório e 82 poços próximos.",
           proj6_li2: "Interpretação estratigráfica e estrutural com apoio de sísmica 3D e mapas geológicos.",
           proj6_li3: "Caracterização petrofísica e estimativa de volumes e reservas de hidrocarbonetos.",
-          proj6_img1_alt: "Mapa estrutural da Areia O-12",
-          proj6_img2_alt: "Mapas de propriedades do modelo estático do reservatório OFIM CNX 09",
+          proj6_img1_alt: "Mapas sedimentológicos, seções estratigráficas e estruturais e mapa estrutural da Areia O-12",
+          proj6_img2_alt: "Mapas de isopropriedades do reservatório OFIM CNX 09",
           proj6_method_label: "Stack:",
           proj6_method: "Petrel · OFM · AutoCAD · MicroStation",
           proj6_result: "modelo integrado e estimativa de reservas",
-          proj6_cta: "Pedir detalhes",
         
           proj1_tag: "Analytics",
           proj1_title: "Analítica de Suporte Operacional",
@@ -1190,11 +1187,11 @@
           label_tip: "Dica:",
           label_stack: "Stack:",
           label_resultado: "Resultado:",
-          proj_cta_demo: "Pedir demo",
+          proj_cta_demo: "Pedir detalhes",
         
           sec_experiencia: "Experiência",
           sec_experiencia_desc:
-            "Minha trajetória profissional abrange diferentes áreas técnicas, de operações em campo a tecnologia e suporte de aplicações—integrando conhecimento operacional com soluções digitais.",
+            "Minha trajetória combina engenharia geológica e de perfuração, planejamento e acompanhamento de operações em campo com tecnologia e suporte a aplicações. Integro essas áreas para atender às necessidades de Oil & Gas com soluções técnicas e digitais.",
         
           xp_econat_logo_alt: "Logo ECONAT",
           xp_doctec_logo_alt: "Logo DOCTEC",
