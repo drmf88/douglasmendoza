@@ -535,8 +535,8 @@
           proj4_result: "control operativo, minimizar riesgos",
           proj4_img1_alt: "Vista general del Pad (Fotografía aérea y diseño de software)",
           proj4_img1_alt_img: "Vista general del Pad (Fotografía aérea y diseño de software)",
-          proj4_img2_alt: "Trayectorias de pozos – Vista 2D y 3D en Compass",
-          proj4_img2_alt_img: "Trayectorias de pozos – Vista 2D y 3D en Compass",
+          proj4_img2_alt: "Trayectoria del pozo en Compass (plan direccional, análisis anticolisión), curva de profundidad vs. tiempo y esquema del pozo",
+          proj4_img2_alt_img: "Trayectoria del pozo en Compass (plan direccional, análisis anticolisión), curva de profundidad vs. tiempo y esquema del pozo",
           
           label_tip: "Tip:",
           label_stack: "Stack:",
@@ -861,8 +861,8 @@
           proj4_result: "operational control, risk mitigation",
           proj4_img1_alt: "Overall Pad View (Aerial Photography and Software Design)",
           proj4_img1_alt_img: "Overall Pad View (Aerial Photography and Software Design)",
-          proj4_img2_alt: "Well Trajectories – 2D and 3D View in Compass",
-          proj4_img2_alt_img: "Well Trajectories – 2D and 3D View in Compass",
+          proj4_img2_alt: "Well trajectory in Compass (directional plan, anti-collision analysis), depth vs. time curve, and well schematic",
+          proj4_img2_alt_img: "Well trajectory in Compass (directional plan, anti-collision analysis), depth vs. time curve, and well schematic",
 
           label_tip: "Tip:",
           label_stack: "Stack:",
@@ -1181,8 +1181,8 @@
           proj4_result: "controle operacional, mitigação de riscos",
           proj4_img1_alt: "Visão geral do Pad (Fotografia aérea e design de software)",
           proj4_img1_alt_img: "Visão geral do Pad (Fotografia aérea e design de software)",
-          proj4_img2_alt: "Trajetórias de poços – Visão 2D e 3D no Compass",
-          proj4_img2_alt_img: "Trajetórias de poços – Visão 2D e 3D no Compass",
+          proj4_img2_alt: "Trajetória do poço no Compass (plano direcional, análise anticolisão), curva de profundidade vs. tempo e esquema do poço",
+          proj4_img2_alt_img: "Trajetória do poço no Compass (plano direcional, análise anticolisão), curva de profundidade vs. tempo e esquema do poço",
 
           label_tip: "Dica:",
           label_stack: "Stack:",
